@@ -27,3 +27,4 @@ The table below lists the amount of non-merge commits between each mainline rele
 | v7.0         | hoolock-7.0      | 90           |
 | v7.1         | hoolock-7.1-1    | 94           |
 | v7.2         | hoolock-7.2      | 105          |
+| v7.4         | hoolock-7.4      | 102          |
